@@ -1,0 +1,46 @@
+/* Admin Login Styles */
+.card {
+    border-radius: 15px;
+    border: none;
+}
+
+.bg-primary {
+    background-color: #3490dc !important;
+}
+
+.btn-primary {
+    background-color: #3490dc;
+    border-color: #3490dc;
+}
+
+.btn-primary:hover {
+    background-color: #227dc7;
+    border-color: #227dc7;
+}
+
+.shadow-lg {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.form-control {
+    padding: 12px 15px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #3490dc;
+    box-shadow: 0 0 0 0.25rem rgba(52, 144, 220, 0.25);
+}
+/* Landing Page Styles */
+.hero-section {
+    background: linear-gradient(135deg, #3490dc 0%, #6574cd 100%);
+}
+
+.feature-card {
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
